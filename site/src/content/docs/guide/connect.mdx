@@ -1,0 +1,44 @@
+---
+title: Adding SmartBiltong Connect
+description: Add the Wi-Fi controller and humidity sensor to the dryer and connect it to Home Assistant.
+next: false
+---
+
+import { Aside } from '@astrojs/starlight/components';
+
+<Aside type="caution" title="Provisional">
+This is the planned layout. The controller is on order. We haven’t tested the wiring, sensor placement or Home Assistant integration yet.
+</Aside>
+
+SmartBiltong Connect swaps the speed knob for an ESP32 Wi-Fi fan controller and adds a humidity sensor inside the box. It uses the same fan and power supply.
+
+## Controller
+
+- Runs from the same 12 V supply (5.5 × 2.1 mm, centre positive, regulated).
+- The fan plugs into a 4-pin PWM output. The controller reads fan speed.
+- An onboard sensor measures room temperature and humidity.
+- We plan to use ESPHome for Home Assistant integration.
+
+The controller is rated for dry indoor use only. Mount it **outside** the box, in its enclosure.
+
+## Sensor placement
+
+Proposed position for the SHT41 sensor:
+
+- **halfway up a long wall,** level with the middle of the hanging meat
+- **halfway between the intake and the exhaust**
+- **between two rods,** so nothing drips onto it
+- **10–20 mm off the wall,** in its holder, so it measures the air and not the plastic
+
+Route the cable out through a small grommeted hole near the exhaust end.
+
+![How the controller, sensors, fan and Home Assistant connect. Architecture only, not a wiring diagram.](../../../assets/images/controller-architecture.svg)
+
+<div class="sb-next-strip not-content">
+	<p><strong>End of the Open build guide.</strong> Read the food-safety notes, inspect the controller specs, or join the waitlist for kits.</p>
+	<div class="sb-next-links">
+		<a href="/docs/food-safety/">Food safety →</a>
+		<a href="/docs/electronics/">Electronics specs →</a>
+		<a href="/waitlist/">Join waitlist →</a>
+	</div>
+</div>

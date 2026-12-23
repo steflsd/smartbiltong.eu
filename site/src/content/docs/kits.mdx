@@ -1,0 +1,149 @@
+---
+title: Planned kits
+description: Compare the free SmartBiltong Open build guide and the upcoming Base, Connect and Complete kits for the IKEA SAMLA 65 L box.
+template: splash
+prev: false
+next: false
+---
+
+import { Aside } from '@astrojs/starlight/components';
+import AirflowDiagram from '../../components/AirflowDiagram.astro';
+import WaitlistForm from '../../components/WaitlistForm.astro';
+
+<Aside type="caution" title="In testing: kits aren’t on sale yet">
+We’re testing the V1 prototype and haven’t set final prices yet. You can build from the free [Open guide](/guide/) today, or [join the waitlist](#join-the-waitlist) below for final pricing and launch updates.
+</Aside>
+
+Every option fits the same IKEA SAMLA 65&nbsp;L box. Start with the free guide or the manual **Base** kit, and the planned **Connect** upgrade reuses the exact same fan, 12&nbsp;V power adapter and mounting holes.
+
+## Compare the four options
+
+<div class="sb-kit-grid not-content">
+	<div class="sb-kit-card sb-kit-card-featured">
+		<div class="sb-kit-head">
+			<h3>SmartBiltong Open</h3>
+			<span class="sb-pill">Available now</span>
+		</div>
+		<p class="sb-kit-sub">Free, open-source build guide (~€75–€85 in DIY parts, excluding tools).</p>
+		<ul>
+			<li>Step-by-step V1 build instructions and parts list</li>
+			<li>Open-source GitHub repository with build log and design notes</li>
+			<li>Source your own rods, mesh, fan and 12&nbsp;V power adapter</li>
+			<li>Free to build, modify and share back under open licences</li>
+		</ul>
+		<div class="sb-kit-actions">
+			<a href="/guide/" class="sb-cta-primary">Start the build guide →</a>
+			<a href="/guide/parts/">Parts list</a>
+		</div>
+	</div>
+
+	<div class="sb-kit-card">
+		<div class="sb-kit-head">
+			<h3>SmartBiltong Base</h3>
+			<span class="sb-pill sb-pill-muted">Planned</span>
+		</div>
+		<p class="sb-kit-sub">Manual dryer kit: skip bulk hardware packs and hacksawing stainless rod.</p>
+		<ul>
+			<li>4 × pre-cut 400&nbsp;mm 304 stainless rods, collars, end caps and compact S-hooks</li>
+			<li>Fitted drilling and cutting templates for the SAMLA’s tapered walls</li>
+			<li>80&nbsp;mm and 120&nbsp;mm fine aluminium insect mesh + exact-length stainless M4 fasteners</li>
+			<li>Arctic P8 80&nbsp;mm adjustable-speed fan, 12&nbsp;V power adapter, speed knob and guide</li>
+		</ul>
+		<div class="sb-kit-actions">
+			<button type="button" class="sb-prefill-btn" data-waitlist-select="SmartBiltong Base">Get Base updates →</button>
+		</div>
+	</div>
+
+	<div class="sb-kit-card">
+		<div class="sb-kit-head">
+			<h3>SmartBiltong Connect</h3>
+			<span class="sb-pill sb-pill-muted">Planned</span>
+		</div>
+		<p class="sb-kit-sub">Smart-home upgrade for SmartBiltong Base or a compatible DIY build.</p>
+		<ul>
+			<li>Wi-Fi fan controller (ESP32), pre-configured for Home Assistant (ESPHome)</li>
+			<li>Inside humidity and temperature sensor with drip-shielded holder and cable</li>
+			<li>Printed controller enclosure (mounts outside the box)</li>
+			<li>Reuses Base’s existing fan, 12&nbsp;V power adapter and mounting holes</li>
+		</ul>
+		<div class="sb-kit-actions">
+			<button type="button" class="sb-prefill-btn" data-waitlist-select="SmartBiltong Connect">Get Connect updates →</button>
+			<a href="/docs/electronics/">Electronics specs</a>
+		</div>
+	</div>
+
+	<div class="sb-kit-card">
+		<div class="sb-kit-head">
+			<h3>SmartBiltong Complete</h3>
+			<span class="sb-pill sb-pill-muted">Planned</span>
+		</div>
+		<p class="sb-kit-sub">Base + Connect together: smart monitoring and fan control from day one.</p>
+		<ul>
+			<li>All stainless rods, hooks, mesh, templates and fasteners from SmartBiltong Base</li>
+			<li>Arctic P8 80&nbsp;mm adjustable-speed fan and 12&nbsp;V power adapter</li>
+			<li>Wi-Fi fan controller, inside humidity/temperature sensor, holder and enclosure</li>
+			<li>Manual speed knob omitted because the smart controller runs the fan directly</li>
+		</ul>
+		<div class="sb-kit-actions">
+			<button type="button" class="sb-prefill-btn" data-waitlist-select="SmartBiltong Complete">Get Complete updates →</button>
+		</div>
+	</div>
+</div>
+
+## Why buy a kit instead of sourcing parts?
+
+Sourcing a single cabinet yourself means buying full-length stainless rod to cut down, ordering bulk packs of M4 fasteners and mesh, and measuring around the SAMLA’s tapered walls by hand. The planned kits pack the exact cut hardware and drilling templates while letting you buy the €10 IKEA box locally instead of paying to ship an empty plastic tub.
+
+<AirflowDiagram />
+
+## Box size, tools and extras
+
+<div class="sb-two-col not-content">
+	<div class="sb-panel">
+		<h3>What you supply</h3>
+		<ul>
+			<li>An IKEA SAMLA 65&nbsp;L box and lid (about €10 locally)</li>
+			<li>A baking or drip tray that fits the box floor cleanly</li>
+			<li>A drill, plus a rotary tool with circle cutter or hole saws</li>
+			<li>For manual builds: a small battery thermo-hygrometer for inside the box</li>
+		</ul>
+	</div>
+	<div class="sb-panel">
+		<h3>Capacity &amp; optional extras</h3>
+		<p>Four removable rods target <strong>2–2.5&nbsp;kg of fresh beef per batch</strong> (roughly 1–1.6&nbsp;kg dried, depending on how dry you like it). At €8 per 100&nbsp;g, each dried kilo is about €80 of market-price biltong. Our first batch hung 2.15&nbsp;kg; the full 2.5&nbsp;kg is still untested.</p>
+		<p><strong>Fan guard pack (optional):</strong> a rigid 80&nbsp;mm metal guard and longer screws for homes with children or pets.</p>
+	</div>
+</div>
+
+<details class="sb-details">
+	<summary>Already have a fan and power adapter? (Base parts-only kit &amp; EU electrical rules)</summary>
+	<p>We also plan to offer a mechanical-only <strong>Base parts kit</strong> without the fan, power adapter or speed knob. Including electrical parts in Europe depends on EU electrical-safety and recycling checks (CE and WEEE); if those checks are still pending at launch, we’ll ship the mechanical parts kit with a direct shopping list for the three electrical parts below:</p>
+	<ul>
+		<li><strong>Arctic P8 PWM PST 80&nbsp;mm fan</strong> (12&nbsp;V, 4-pin): used by Base and Connect</li>
+		<li><strong>12&nbsp;V regulated power adapter</strong> (5.5 × 2.1&nbsp;mm centre-positive plug): used by Base and Connect</li>
+		<li><strong>4-pin adjustable speed knob, DC socket and hook-up wire</strong>: Base only (stays handy as a manual fallback)</li>
+	</ul>
+</details>
+
+## Planned upgrade from Base to Connect
+
+1. Unplug the manual speed knob.
+2. Plug the existing fan and 12&nbsp;V power adapter into the smart controller.
+3. Drill a sensor cable hole and clip in the humidity sensor holder.
+4. Add the controller to Home Assistant.
+
+## Join the waitlist
+
+<div class="sb-waitlist-split">
+	<div class="sb-waitlist-copy">
+		<p>Pick a kit above or leave your preference open. We’ll email you once V1 testing wraps up with final pricing, kit contents and launch dates.</p>
+		<ul>
+			<li>No payment, no reservation, no obligation</li>
+			<li>Includes airflow and drying-batch results along the way</li>
+			<li>Want to start this weekend? Follow the <a href="/guide/">free Open build guide</a></li>
+		</ul>
+	</div>
+	<div>
+		<WaitlistForm />
+	</div>
+</div>

@@ -1,0 +1,59 @@
+# Changelog
+
+## Unreleased
+
+- Replaced the V2 breadboard learning plan in `electronics/` with a design page for the V2 ESP32-S3 controller: requirements, circuit decisions and development path. The lab-by-lab learning plan moved to a personal notes repo.
+- Imported the 4 December 2026 draft v0.5 build journal into Git.
+- Moved the journal into Markdown and added a build command for the static HTML page.
+- Extracted the seven existing technical diagrams as standalone SVGs.
+- Recorded V1 construction status, future design work and proposed licences.
+- Added the V1 hardware record, an empty-cabinet airflow test plan and a layout for future project files.
+- Added three V1 build photos showing the installed rods, drip tray and vent markings.
+- Recorded V1 ventilation cutout specifications (75 mm exhaust, 110 mm intake, 3.5 mm Dremel 678 pivot hole), internal cutting procedure and lessons learned.
+- Updated proposed hardware and documentation licences to CC BY-NC-SA 4.0 (retaining MIT for firmware).
+- Expanded the airflow experiment plan with a damp-sponge uniformity test, V1 vs V2 ventilation comparison and optional future instrumentation notes.
+- Added unvalidated curing/recipe reference notes in `experiments/recipes/` and the staged V2 ESP32-S3 breadboard learning plan in `electronics/`.
+- Recorded the M4 fastener assortment (8–30 mm, €9.06) in the bill of materials and noted that the exhaust fan still needs longer bolts.
+- Added a ventilation assembly section to the build guide with intake and exhaust stack diagrams and a diagonal tightening sequence, replacing the earlier fan mounting diagram.
+- Recorded tested vent screw lengths: 12 mm fits the intake; 35 mm fits the exhaust only without the guard, so the exhaust spec is now 40 mm. Recorded the fan cable position (bottom right viewed from inside) and the fan orientation for extraction, with a photo of the mounted V1 exhaust fan.
+- Added a "Stop here for a manual dryer" section to the build guide and manual-path parts to the bill of materials.
+- Defined the base kit contents and an upgrade path where the smart add-on reuses the fan, power supply and mounts.
+- Recorded the Arthofer controller's published power, fan, sensor and enclosure specs.
+- Made the exhaust fan guard optional (35 mm screws without it, 40 mm with it) and recorded the Aideepen CNY-F-A5-PRO as the candidate manual speed controller.
+- Recorded the Mean Well GST25E12 as the recommended kit power supply, with an untested budget alternative.
+- Recorded heat as an open question: no heater in V1 or the base kit until fan-only tests in summer and winter show it is needed.
+- Recorded the manual speed-control parts ordered for base-kit testing: Aideepen controller 2-pack, DC sockets and 22 AWG wire.
+- Added a cost-per-dryer table to the bill of materials, counting only the parts one dryer uses from each pack, with amounts paid from order history.
+- Split the bill of materials into base kit, buyer supplies, smart add-on, optional extras and non-dryer items, each with cost per dryer.
+- Recorded the fan and 120 mm mesh prices, bringing the base kit to about €53 per dryer before hooks.
+- Recorded the SAMLA box and lid price; a complete manual dryer costs about €71.50 before hooks.
+- Added a lite ESP32-S3 controller to the roadmap, with scope, cost target, licence check and compliance path.
+- Added 28 mm 304 stainless S-hooks (€7.04 / 50) as the hook test candidate, bringing the base kit to about €56 per dryer.
+- Added a 2-pack thermo-hygrometer (inside and room) as the recommended manual monitoring.
+- Relaxed the stainless rule for drip trays, which only catch discarded drips; rods and hooks stay stainless.
+- Added the public website in `site/` (Astro + Starlight): home, kits and pricing, how it works, FAQ, waitlist, a step-by-step build guide and project pages. Internal notes stay out of the site.
+- Added the project's main features to the home page.
+- Set the site brand to SmartBiltong and its URL to smartbiltong.eu.
+- Made the project open source: CERN-OHL-S-2.0 for hardware, CC BY-SA 4.0 for documentation, MIT for firmware, with a trademark note for the SmartBiltong name. Replaces the proposed CC BY-NC-SA 4.0.
+- Added the full licence texts in `LICENSES/` and a `LICENSE.md` summary.
+- Adopted the SmartBiltong product names (Open, Base, Connect, Complete, Lab) across the site, and added a Lab page.
+- Added Cloudflare Workers deployment for the site (`wrangler.jsonc`, `pnpm deploy`) on smartbiltong.eu.
+- Added Impressum and privacy pages to the site, linked from a footer on every page.
+- Added a Loops waitlist form to the site and a waitlist section to the privacy policy. Connected to the Loops form; sign-ups arrive tagged userGroup=waitlist.
+- Took the site offline and replaced the personal details in the Impressum and privacy policy with TODO placeholders until a business address is in place. `pnpm run deploy` now refuses to run while placeholders remain.
+- Relaunched with an interim Impressum showing only SmartBiltong, Kärnten and the contact email. It must be completed with the business address and trade registration before anything is sold.
+- New home page hero: "Biltong at home, in a box you build yourself", with the open-source kit in the tagline and a build-guide button.
+- Put the waitlist form on the home page, straight under the hero.
+- Made the website the only copy of the build guide and project pages. Merged the extra detail from the offline journal into the site (full build log, heat rules, controller specs, hook-making notes, marking and guard details) and removed the journal, its Pandoc build and the duplicate images. Moved meat sourcing and flavour notes to `experiments/recipes/`.
+- Kits page: bundled electrical parts are now marked as pending CE and WEEE registration. Privacy policy: unsubscribing stops emails, and deletion is on request.
+- Added a GitHub Actions check that builds the site and fails on broken internal links.
+- Adopted the Aideepen CNY-F-A5-PRO as the manual speed controller and logged the first empty-box airflow run (11 December 2026).
+- Added the project status page and the V1 parts list to the site.
+- Added `AGENTS.md` with repository conventions, and the drying-batch log layout in `experiments/drying/`.
+- Redesigned the site's home, kits and Lab pages, header, footer and waitlist form, and added a social preview image.
+- Replaced Wrangler with the `cf` CLI for site deploys: `cloudflare.config.ts` replaces `wrangler.jsonc`.
+- Recorded the verified SHT41 breadboard wiring for the V2 controller.
+- Logged drying batch 01 (13–16 December 2026): 2.15 kg hung, about 35 % raw weight loss in about 70 hours, with proposed changes for batch 2.
+- Added batch 01 to the site's status, Lab, FAQ, kits and build log pages, and widened the dried-yield estimate to 1–1.6 kg.
+- Corrected the food-safety page: hook material is still under review, not confirmed 304 stainless.
+- Aligned the `pieces.csv` layout with batch 01, and added the legal placeholder check to CI.

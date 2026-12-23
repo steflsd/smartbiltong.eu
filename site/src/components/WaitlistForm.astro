@@ -1,0 +1,443 @@
+---
+interface Props {
+	doneHeading?: 'h2' | 'h3';
+}
+const { doneHeading = 'h3' } = Astro.props;
+const DoneHeading = doneHeading;
+
+// Loops form endpoint. Find the ID in Loops: Forms → your form → Settings → Form endpoint.
+const LOOPS_FORM_ID = 'cmxaxxfu50pw70kywppheb1tm';
+const endpoint = LOOPS_FORM_ID ? `https://app.loops.so/api/newsletter-form/${LOOPS_FORM_ID}` : '';
+const instanceId = `wl-${Math.random().toString(36).slice(2, 8)}`;
+const emailId = `${instanceId}-email`;
+const emailErrId = `${instanceId}-email-err`;
+const interestId = `${instanceId}-interest`;
+const hintId = `${instanceId}-hint`;
+---
+
+{
+	endpoint ? (
+		<div class="waitlist-shell not-content">
+			<noscript>
+				<div class="waitlist-noscript">
+					<p>
+						JavaScript is turned off. To join the waitlist, email{' '}
+						<a href="mailto:hello@smartbiltong.eu?subject=SmartBiltong%20waitlist">hello@smartbiltong.eu</a>{' '}
+						and let us know which kit or build interests you.
+					</p>
+				</div>
+				<style>{`.waitlist-js-form { display: none !important; }`}</style>
+			</noscript>
+
+			<form class="waitlist waitlist-js-form" method="post" action={endpoint} data-endpoint={endpoint} novalidate>
+				<div class="fields">
+					<label>
+						<span>First name <small>(optional)</small></span>
+						<input type="text" name="firstName" autocomplete="given-name" />
+					</label>
+					<div class="field-group">
+						<label for={emailId}>
+							<span>Email <small>(required)</small></span>
+						</label>
+						<input
+							id={emailId}
+							type="email"
+							name="email"
+							autocomplete="email"
+							placeholder="you@example.com"
+							required
+							aria-describedby={emailErrId}
+						/>
+						<p id={emailErrId} class="field-error" aria-live="polite"></p>
+					</div>
+				</div>
+
+				<div class="field-group">
+					<label for={interestId}>
+						<span>Which build interests you most? <small>(optional)</small></span>
+					</label>
+					<div class="select-wrap">
+						<select id={interestId} name="notes" aria-describedby={hintId}>
+							<option value="" selected>No preference</option>
+							<option value="SmartBiltong Open">SmartBiltong Open (DIY from the free guide)</option>
+							<option value="SmartBiltong Base">SmartBiltong Base (Manual kit)</option>
+							<option value="SmartBiltong Connect">SmartBiltong Connect (Smart-home upgrade)</option>
+							<option value="SmartBiltong Complete">SmartBiltong Complete (Base + Connect)</option>
+						</select>
+					</div>
+					<p id={hintId} class="field-hint">We use this to estimate demand.</p>
+				</div>
+
+				<input type="hidden" name="userGroup" value="waitlist" />
+				<button type="submit">Join the waitlist</button>
+
+				<p class="status status-polite" role="status" aria-live="polite"></p>
+				<p class="status status-alert" role="alert" aria-live="assertive"></p>
+
+				<p class="fine-print">
+					A few updates as V1 testing wraps up. Never spam, unsubscribe anytime. See the{' '}
+					<a href="/privacy/">privacy policy</a>.
+				</p>
+			</form>
+
+			<div class="waitlist-done" tabindex="-1" hidden>
+				<DoneHeading class="done-heading">You’re on the list</DoneHeading>
+				<p>
+					We’ll email you with final kit pricing, availability, and drying-batch results as V1 testing wraps up.
+				</p>
+				<div class="done-actions">
+					<a href="/guide/" class="done-primary">Explore the free Open guide →</a>
+					<button type="button" class="done-reset">Add another email</button>
+				</div>
+			</div>
+		</div>
+	) : (
+		<p class="waitlist-pending">The sign-up form is being set up. Check back shortly.</p>
+	)
+}
+
+<script>
+	const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+
+	for (const shell of document.querySelectorAll<HTMLElement>('.waitlist-shell')) {
+		const form = shell.querySelector<HTMLFormElement>('form.waitlist');
+		const donePanel = shell.querySelector<HTMLElement>('.waitlist-done');
+		if (!form || !donePanel) continue;
+
+		const emailInput = form.querySelector<HTMLInputElement>('input[name="email"]')!;
+		const emailErr = form.querySelector<HTMLElement>('.field-error')!;
+		const politeStatus = form.querySelector<HTMLElement>('.status-polite')!;
+		const alertStatus = form.querySelector<HTMLElement>('.status-alert')!;
+		const submitBtn = form.querySelector<HTMLButtonElement>('button[type="submit"]')!;
+		const resetBtn = donePanel.querySelector<HTMLButtonElement>('.done-reset');
+		const idleLabel = submitBtn.textContent || 'Join the waitlist';
+
+		const clearEmailError = () => {
+			emailInput.removeAttribute('aria-invalid');
+			emailErr.textContent = '';
+		};
+
+		emailInput.addEventListener('input', () => {
+			if (emailInput.hasAttribute('aria-invalid')) {
+				clearEmailError();
+			}
+		});
+
+		resetBtn?.addEventListener('click', () => {
+			donePanel.hidden = true;
+			form.hidden = false;
+			politeStatus.textContent = '';
+			alertStatus.textContent = '';
+			emailInput.focus();
+		});
+
+		form.addEventListener('submit', async (event) => {
+			event.preventDefault();
+			alertStatus.textContent = '';
+			politeStatus.textContent = '';
+
+			const emailVal = emailInput.value.trim();
+			if (!emailVal || !EMAIL_RE.test(emailVal)) {
+				emailInput.setAttribute('aria-invalid', 'true');
+				emailErr.textContent = emailVal
+					? 'Enter a valid email address (for example, name@example.com).'
+					: 'Enter your email address to join the waitlist.';
+				emailInput.focus();
+				return;
+			}
+			clearEmailError();
+
+			submitBtn.disabled = true;
+			submitBtn.textContent = 'Joining…';
+			politeStatus.textContent = 'Signing you up…';
+
+			try {
+				const body = new URLSearchParams(new FormData(form) as unknown as Record<string, string>);
+				const res = await fetch(form.dataset.endpoint!, {
+					method: 'POST',
+					body: body.toString(),
+					headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+				});
+				if (res.status === 429) {
+					throw new Error('rate-limit');
+				}
+				const data = await res.json().catch(() => ({}));
+				if (!res.ok || !data.success) {
+					throw new Error('server-error');
+				}
+				form.reset();
+				politeStatus.textContent = "You're on the list.";
+				form.hidden = true;
+				donePanel.hidden = false;
+				donePanel.focus();
+			} catch (err) {
+				politeStatus.textContent = '';
+				if (err instanceof Error && err.message === 'rate-limit') {
+					alertStatus.textContent = 'Too many sign-ups right now. Please try again in a few minutes.';
+				} else if (
+					err instanceof TypeError ||
+					(err instanceof Error && /failed to fetch|load failed|network/i.test(err.message))
+				) {
+					alertStatus.textContent =
+						'Could not reach the waitlist service. Check your connection and try again, or email hello@smartbiltong.eu.';
+				} else {
+					alertStatus.textContent =
+						'Could not sign you up right now. Please try again, or email hello@smartbiltong.eu.';
+				}
+			} finally {
+				submitBtn.disabled = false;
+				submitBtn.textContent = idleLabel;
+			}
+		});
+	}
+
+	/* Allow kit cards on /kits/ to pre-select an option, restore hidden form, and confirm selection */
+	document.addEventListener('click', (event) => {
+		const trigger = (event.target as HTMLElement | null)?.closest<HTMLElement>('[data-waitlist-select]');
+		if (!trigger) return;
+		const targetValue = trigger.dataset.waitlistSelect;
+		const shell = document.querySelector<HTMLElement>('.waitlist-shell');
+		const form = shell?.querySelector<HTMLFormElement>('form.waitlist');
+		const donePanel = shell?.querySelector<HTMLElement>('.waitlist-done');
+		if (!form) return;
+
+		if (form.hidden) {
+			form.hidden = false;
+			if (donePanel) donePanel.hidden = true;
+		}
+
+		const select = form.querySelector<HTMLSelectElement>('select[name="notes"]');
+		const email = form.querySelector<HTMLInputElement>('input[name="email"]');
+		const politeStatus = form.querySelector<HTMLElement>('.status-polite');
+
+		if (select && targetValue !== undefined) {
+			select.value = targetValue;
+			select.dataset.prefilled = 'true';
+			setTimeout(() => delete select.dataset.prefilled, 1600);
+			if (politeStatus) {
+				politeStatus.textContent = `Selected ${targetValue}. Enter your email to join the waitlist.`;
+			}
+		}
+
+		const section = document.getElementById('join-the-waitlist') || form;
+		section.scrollIntoView({ behavior: 'smooth', block: 'start' });
+		setTimeout(() => email?.focus({ preventScroll: true }), 250);
+	});
+</script>
+
+<style>
+	.waitlist,
+	.waitlist-done,
+	.waitlist-noscript {
+		max-width: 36rem;
+		padding: 1.5rem;
+		border: 1px solid var(--sl-color-gray-5);
+		border-radius: 0.75rem;
+		background: var(--sl-color-gray-6);
+	}
+	.waitlist {
+		display: grid;
+		gap: 1rem;
+	}
+	.waitlist[hidden],
+	.waitlist-done[hidden] {
+		display: none;
+	}
+	.waitlist-noscript p {
+		margin: 0;
+		font-size: var(--sl-text-sm);
+		line-height: 1.55;
+		color: var(--sl-color-gray-2);
+	}
+	.waitlist-noscript a {
+		color: var(--sl-color-accent-high);
+	}
+	.fields {
+		display: grid;
+		gap: 1rem;
+		grid-template-columns: repeat(auto-fit, minmax(min(13rem, 100%), 1fr));
+	}
+	.field-group,
+	label {
+		display: grid;
+		min-width: 0;
+		gap: 0.35rem;
+	}
+	label {
+		font-weight: 600;
+		font-size: var(--sl-text-sm);
+		color: var(--sl-color-white);
+	}
+	label small {
+		font-weight: 400;
+		color: var(--sl-color-gray-3);
+	}
+	.field-hint {
+		margin: 0;
+		font-size: var(--sl-text-xs);
+		color: var(--sl-color-gray-3);
+	}
+	.field-error {
+		margin: 0;
+		min-height: 0;
+		font-size: var(--sl-text-xs);
+		font-weight: 600;
+		color: var(--sb-error);
+	}
+	.field-error:empty {
+		display: none;
+	}
+	.select-wrap {
+		position: relative;
+		display: grid;
+	}
+	.select-wrap::after {
+		content: '';
+		position: absolute;
+		inset-inline-end: 0.85rem;
+		top: 50%;
+		width: 0.5rem;
+		height: 0.5rem;
+		border-right: 2px solid var(--sl-color-gray-2);
+		border-bottom: 2px solid var(--sl-color-gray-2);
+		transform: translateY(-65%) rotate(45deg);
+		pointer-events: none;
+	}
+	input,
+	select {
+		min-width: 0;
+		width: 100%;
+		padding: 0.6rem 0.75rem;
+		border: 1px solid var(--sb-input-border);
+		border-radius: 0.45rem;
+		background: var(--sl-color-black);
+		color: var(--sl-color-white);
+		font: inherit;
+		transition: border-color 0.2s ease, box-shadow 0.2s ease;
+	}
+	select[data-prefilled='true'] {
+		border-color: var(--sl-color-accent);
+		box-shadow: 0 0 0 2px var(--sl-color-accent-low);
+	}
+	input::placeholder {
+		color: var(--sl-color-gray-3);
+		opacity: 0.9;
+	}
+	select {
+		appearance: none;
+		padding-inline-end: 2.35rem;
+		cursor: pointer;
+	}
+	input[aria-invalid='true'] {
+		border-color: var(--sb-error);
+	}
+	input:focus-visible,
+	select:focus-visible {
+		outline: 2px solid var(--sl-color-accent);
+		outline-offset: 2px;
+	}
+	button[type='submit'] {
+		justify-self: start;
+		min-height: 2.75rem;
+		padding: 0.65rem 1.35rem;
+		border: 1px solid var(--sl-color-accent);
+		border-radius: 999rem;
+		background: var(--sl-color-accent);
+		color: var(--sl-color-black);
+		font: inherit;
+		font-weight: 600;
+		cursor: pointer;
+		transition: filter 0.15s ease;
+	}
+	button[type='submit']:hover:not(:disabled) {
+		filter: brightness(1.08);
+	}
+	button[type='submit']:focus-visible {
+		outline: 2px solid var(--sl-color-accent-high);
+		outline-offset: 2px;
+	}
+	button[type='submit']:disabled {
+		opacity: 0.65;
+		cursor: wait;
+	}
+	/* Keep live regions mounted in the accessibility tree (never display: none) */
+	.status {
+		margin: 0;
+		font-size: var(--sl-text-sm);
+		line-height: 1.45;
+	}
+	.status:empty {
+		position: absolute;
+		width: 1px;
+		height: 1px;
+		overflow: hidden;
+		clip-path: inset(50%);
+		white-space: nowrap;
+	}
+	.status-polite {
+		color: var(--sl-color-accent-high);
+		font-weight: 600;
+	}
+	.status-alert {
+		color: var(--sb-error);
+		font-weight: 600;
+	}
+	.fine-print {
+		margin: 0;
+		font-size: var(--sl-text-xs);
+		line-height: 1.5;
+		color: var(--sl-color-gray-3);
+	}
+	.fine-print a {
+		color: var(--sl-color-accent-high);
+	}
+	.waitlist-done {
+		display: grid;
+		gap: 0.75rem;
+	}
+	.done-heading {
+		margin: 0;
+		font-size: var(--sl-text-xl);
+		color: var(--sl-color-white);
+	}
+	.waitlist-done p {
+		margin: 0;
+		font-size: var(--sl-text-sm);
+		line-height: 1.55;
+		color: var(--sl-color-gray-2);
+	}
+	.done-actions {
+		display: flex;
+		flex-wrap: wrap;
+		align-items: center;
+		gap: 1rem;
+		margin-top: 0.25rem;
+	}
+	.done-primary {
+		display: inline-flex;
+		align-items: center;
+		min-height: 2.75rem;
+		color: var(--sl-color-accent-high);
+		font-weight: 600;
+		font-size: var(--sl-text-sm);
+		text-decoration: none;
+	}
+	.done-primary:hover {
+		text-decoration: underline;
+	}
+	.done-reset {
+		min-height: 2.75rem;
+		padding: 0.5rem 1rem;
+		border: 1px solid var(--sb-input-border);
+		border-radius: 999rem;
+		background: transparent;
+		color: var(--sl-color-gray-2);
+		font-size: var(--sl-text-xs);
+		font-weight: 600;
+		cursor: pointer;
+	}
+	.done-reset:hover {
+		color: var(--sl-color-white);
+		border-color: var(--sl-color-gray-2);
+	}
+</style>

@@ -1,0 +1,97 @@
+---
+title: SmartBiltong Lab
+description: Readings and limits of the first empty-box test and drying batch, plus the next experiments.
+template: splash
+prev: false
+next: false
+---
+
+import { Image } from 'astro:assets';
+import exhaustFanImg from '../../assets/images/v1-exhaust-fan-mounted.jpg';
+
+Every hardware decision is tested on the V1 cabinet and logged here, including what a run *doesn’t* prove yet. Raw CSV logs live in [experiments/ on GitHub](https://github.com/steflsd/smartbiltong/tree/main/experiments).
+
+<div class="sb-tracker not-content" aria-label="Experiment roadmap">
+	<div class="sb-tracker-step sb-tracker-step-done">
+		<span class="sb-tracker-status">1 · Done</span>
+		<span class="sb-tracker-title">Empty-box airflow direction</span>
+	</div>
+	<div class="sb-tracker-step sb-tracker-step-done">
+		<span class="sb-tracker-status">2 · Done</span>
+		<span class="sb-tracker-title">First drying batch</span>
+	</div>
+	<div class="sb-tracker-step sb-tracker-step-next">
+		<span class="sb-tracker-status">3 · Next</span>
+		<span class="sb-tracker-title">Side-by-side sensor baseline</span>
+	</div>
+	<div class="sb-tracker-step">
+		<span class="sb-tracker-status">4 · Planned</span>
+		<span class="sb-tracker-title">Four-rod sponge uniformity</span>
+	</div>
+</div>
+
+## 13 December 2026 · First drying batch
+
+**Twelve strips of beef, 2.15 kg when hung, lost about 35% of their weight in about 70 hours.** The fan ran near minimum for most of the batch.
+
+| Time since hanging | Total weight | Weight loss |
+| --- | --- | --- |
+| 0 h | 2,149.5 g | — |
+| 25.5 h | 1,821.8 g | 15.2% |
+| 47.75 h | 1,567.7 g | 27.1% |
+| 70 h | about 1,404 g | about 35% |
+
+The hanging weights left out the rub and hooks, but later weights include them, so the real loss was about 2–3 points higher. The final total adds up each strip’s weight when it came down: four came down early, and one of those weights is an estimate.
+
+### What the batch tells us
+
+- **Moisture left the box.** Whenever we read both sensors after hanging, the air inside held more water than the room air.
+- **The rods dried at similar rates.** After two days, average loss per rod ranged from 26.4% to 28.3%.
+- **Individual strips varied much more.** Strips of the same hanging weight finished up to about 9 points apart. We suspect thickness, but didn’t record it. Next time we’ll measure each strip.
+
+This was an unvalidated trial. Weight loss doesn’t show that meat is safe to eat. Read the [food-safety notes](/docs/food-safety/).
+
+## 11 December 2026 · First empty-box run
+
+**Air entered through the low intake and left through the high exhaust.** At maximum speed a tissue held outside the intake stayed against the mesh, and we could feel air leaving the fan. At minimum speed the pull was hard to detect.
+
+<div class="sb-lab-split">
+	<div>
+		<h3>Readings at maximum speed</h3>
+
+| Local time (CET) | Inside cabinet | Room |
+| --- | --- | --- |
+| 15:33 | 24.4 °C · 31% RH | 24.5 °C · 30.3% RH |
+| 16:33 | 24.4 °C · 31% RH | 24.3 °C · 31% RH |
+
+RH means relative humidity. We used a battery hygrometer inside and a separate living-room sensor without comparing them side by side first, so a difference this small could simply be sensor offset.
+	</div>
+	<figure class="sb-photo-compact not-content">
+		<Image
+			src={exhaustFanImg}
+			widths={[420, 720]}
+			sizes="(min-width: 48rem) 320px, 85vw"
+			alt="Arctic P8 80 mm exhaust fan mounted on the outside of the SAMLA box wall."
+		/>
+		<figcaption>The V1 exhaust mounted outside the wall. Tested with both meshes installed, lid closed, rods empty, and no outer fan guard.</figcaption>
+	</figure>
+</div>
+
+### What the empty-box test tells us
+
+The fan faces the right way and runs cleanly without whine. These readings alone can’t tell us how much air moved or whether airflow reaches every hanging position evenly. We took no fan-off baseline, didn’t record sensor or tray positions, and the manual knob has no speed readout yet. Timestamps are observation times rather than start time.
+
+## Next experiments
+
+- **Repeatability:** compare sensors side by side, mark knob positions and record a fan-off baseline.
+- **Uniformity:** compare moisture loss from identical damp sponges hung across all four rods.
+- **Second batch:** cut more even strips, record their thickness and weigh them on their hooks from the start.
+
+<div class="sb-next-strip not-content">
+	<p><strong>Follow along as tests run.</strong> Inspect the raw logs on GitHub or build along with the Open guide.</p>
+	<div class="sb-next-links">
+		<a href="https://github.com/steflsd/smartbiltong/tree/main/experiments">Raw experiment logs →</a>
+		<a href="/status/">Project status →</a>
+		<a href="/waitlist/">Get test updates →</a>
+	</div>
+</div>

@@ -1,0 +1,6 @@
+# Local secrets (Cloudflare API token)
+.env
+.env.*
+
+# macOS
+.DS_Store

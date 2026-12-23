@@ -1,0 +1,36 @@
+---
+title: 4. Fan speed control
+description: Wire the 12 V power supply, a PWM speed knob and the fan.
+---
+
+import { Aside } from '@astrojs/starlight/components';
+
+<Aside type="caution" title="Provisional">
+The Arctic P8 ran and restarted at minimum speed on the Aideepen CNY-F-A5-PRO. The enclosure is still in development. [First run results](/lab/).
+</Aside>
+
+SmartBiltong Base runs the fan from a 4-pin PWM speed controller with a knob. The power supply and fan are the same ones SmartBiltong Connect uses later.
+
+## Parts
+
+- 12 V regulated power supply with a 5.5 × 2.1 mm centre-positive plug
+- 4-pin PWM speed controller (8–24 V input)
+- Female 5.5 × 2.1 mm DC socket with screw terminals
+- Two short lengths of 22 AWG wire, red and black
+
+## Wiring
+
+1. Connect the red wire to the **+** terminal of the DC socket and the black wire to **−**. If the socket isn't marked, check polarity with a multimeter.
+2. Connect the other ends to the speed controller's input: red to **V+**, black to **GND**.
+3. Before connecting the fan, plug in the supply and measure about 12 V across the controller's input.
+4. Plug the fan into the controller's 4-pin output.
+5. Turn the knob to minimum and check the fan keeps turning without stalling or clicking.
+6. Mark a few knob positions so you can repeat settings between batches.
+
+Keep the controller outside the box, dry and away from drips.
+
+Use a PWM controller like this rather than a variable-voltage adapter. Many 12 V fans stall at low voltage instead of running slowly.
+
+## Monitoring without Connect
+
+Put a battery thermo-hygrometer inside the box, out of the way of drips, so you can see the temperature and humidity. A second one in the room lets you compare. Check them side by side first and note any difference between them.

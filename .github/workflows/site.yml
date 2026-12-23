@@ -1,0 +1,36 @@
+name: site
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: site
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 12
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: pnpm
+          cache-dependency-path: site/pnpm-lock.yaml
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm run check:legal
+      - run: pnpm build
+      - name: Check internal links
+        run: |
+          broken=0
+          for p in $(grep -rhoE 'href="/[^"#?]*' dist | sed 's/href="//' | sort -u); do
+            f="dist${p%/}"
+            if [ ! -e "$f" ] && [ ! -e "$f/index.html" ] && [ ! -e "$f.html" ]; then
+              echo "Broken link: $p"; broken=1
+            fi
+          done
+          exit $broken

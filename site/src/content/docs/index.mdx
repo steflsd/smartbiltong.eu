@@ -1,0 +1,109 @@
+---
+title: Open-source biltong dryer
+description: Build a repairable biltong dryer in an IKEA SAMLA 65 L box with stainless hanging rods, adjustable-speed ventilation and an optional Home Assistant upgrade.
+template: splash
+hero:
+  title: Biltong at home, in a box you build yourself
+  tagline: Build an open-source dryer in an IKEA SAMLA 65&nbsp;L box with our free guide (~€75–€85 in parts), or join the waitlist for upcoming kits.
+  image:
+    alt: Inside the SmartBiltong V1 prototype, seen from above, with four stainless hanging rods across the IKEA SAMLA box and a drip tray underneath.
+    file: ../../assets/images/v1-rods-and-drip-tray.jpg
+  actions:
+    - text: Read the build guide
+      link: /guide/
+      icon: right-arrow
+    - text: Compare planned kits
+      link: /kits/
+      variant: secondary
+---
+
+import { Aside } from '@astrojs/starlight/components';
+import AirflowDiagram from '../../components/AirflowDiagram.astro';
+import WaitlistForm from '../../components/WaitlistForm.astro';
+
+<div class="sb-status-bar not-content">
+	<span class="sb-status-dot" aria-hidden="true"></span>
+	<p><strong>V1 prototype in testing.</strong> The open build guide is live today; kits are in development. <a href="/status/">Project status</a> · <a href="/lab/">Lab notes</a> · <a href="/faq/">FAQ</a> · <a href="https://github.com/steflsd/smartbiltong">GitHub</a></p>
+</div>
+
+## Why make biltong at home
+
+Good biltong in Europe often sells for **€7–€9 per 100&nbsp;g** (around €80/kg). A 65&nbsp;L cabinet targets **2–2.5&nbsp;kg of fresh beef per batch**—roughly 1–1.6&nbsp;kg dried, depending on how dry you like it—while V1 DIY parts run around **€75–€85** including the IKEA box and drip tray. It can pay for itself in a batch or two while letting you control the cut, fat, spice and dryness.
+
+<div class="sb-feature-grid not-content">
+	<div class="sb-feature">
+		<h3>Steady room-air flow, no hot bulb</h3>
+		<p>An external 80&nbsp;mm adjustable-speed fan draws air steadily across the box. Leaving out the traditional 230&nbsp;V light bulb keeps mains power away from dripping meat and prevents over-heating the outside of the strips.</p>
+	</div>
+	<div class="sb-feature">
+		<h3>Cleanable, insect-proof interior</h3>
+		<p>Fine aluminium mesh seals both vents, four stainless rods lift straight out for washing, and the unmodified IKEA SAMLA lid pops off cleanly between batches.</p>
+	</div>
+	<div class="sb-feature">
+		<h3>Standard, repairable parts</h3>
+		<p>An IKEA SAMLA 65&nbsp;L box, standard M4 fasteners and a standard 80&nbsp;mm PC fan. Nothing glued, nothing proprietary—build it, fix it, improve it.</p>
+	</div>
+	<div class="sb-feature">
+		<h3>Start manual, add smart monitoring later</h3>
+		<p>Run it with a simple speed knob today. The planned Connect upgrade reuses the exact same fan, 12&nbsp;V power adapter and mounting holes to add humidity, temperature and fan-speed tracking in Home Assistant.</p>
+	</div>
+</div>
+
+## How the airflow works
+
+<AirflowDiagram />
+
+Air enters low above the drip tray and is pulled out high on the opposite wall, keeping the fan and power adapter outside the box. [Read how it works](/how-it-works/)—including why there’s no heater—or follow our [Lab notes](/lab/) as we test uniformity across the four rods.
+
+## Build it free today, or wait for a kit
+
+<div class="sb-paths-grid not-content">
+	<div class="sb-path">
+		<h3>SmartBiltong Open <span class="sb-pill">Available now</span></h3>
+		<p>Follow the free, open-source V1 build guide and parts list to source everything yourself (~€75–€85 in parts, excluding tools), customize the build, and share improvements back.</p>
+		<ul>
+			<li>Step-by-step build instructions with diagrams and workshop notes</li>
+			<li>Complete V1 parts list and open-source GitHub repository</li>
+			<li>Open hardware and documentation licences</li>
+		</ul>
+		<div class="sb-path-links">
+			<a href="/guide/" class="sb-link-strong">Start the build guide →</a>
+			<a href="/guide/parts/">V1 parts list</a>
+			<a href="/faq/">Common questions</a>
+		</div>
+	</div>
+	<div class="sb-path">
+		<h3>Planned kits <span class="sb-pill sb-pill-muted">In development</span></h3>
+		<p>Everything sized and ready for a SAMLA 65&nbsp;L box, without buying bulk hardware packs or hacksawing stainless steel rods at home.</p>
+		<ul>
+			<li>Pre-cut 400&nbsp;mm 304 stainless rods, collars, end caps and compact hooks</li>
+			<li>Fitted drilling templates for the SAMLA’s tapered walls</li>
+			<li>Manual <strong>Base</strong> kit, or <strong>Connect / Complete</strong> with smart monitoring</li>
+		</ul>
+		<div class="sb-path-links">
+			<a href="/kits/" class="sb-link-strong">Compare planned kits →</a>
+			<a href="/docs/build-log/">Build log</a>
+		</div>
+	</div>
+</div>
+
+<Aside type="note" title="Food safety">
+This is an experimental drying cabinet, not a validated food-processing appliance. Safe biltong depends on your meat, cure and method. Read the [food-safety notes](/docs/food-safety/) before your first batch.
+</Aside>
+
+## Join the waitlist
+
+<div class="sb-waitlist-split">
+	<div class="sb-waitlist-copy">
+		<p>We’re testing the V1 prototype now and haven’t set final kit prices yet. Join the list for pricing, kit availability and drying-batch results as testing wraps up.</p>
+		<ul>
+			<li>First notice when kits open, with final pricing</li>
+			<li>Test results from our airflow and drying batches</li>
+			<li>Build guide updates and printable templates as they ship</li>
+		</ul>
+		<p class="sb-muted-note">No payment, no reservation, no obligation. Have a question? Check the <a href="/faq/">FAQ</a> or follow the build on <a href="https://github.com/steflsd/smartbiltong">GitHub</a>.</p>
+	</div>
+	<div>
+		<WaitlistForm />
+	</div>
+</div>

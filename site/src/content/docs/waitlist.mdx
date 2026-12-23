@@ -1,0 +1,27 @@
+---
+title: Join the waitlist
+description: Hear first when SmartBiltong kits are ready, with final pricing and test results.
+template: splash
+prev: false
+next: false
+hero:
+  title: Join the waitlist
+  tagline: We’re testing the V1 prototype and haven’t set final prices yet. Sign up for pricing, kit availability and drying-batch results.
+---
+
+import WaitlistForm from '../../components/WaitlistForm.astro';
+
+<div class="sb-waitlist-split">
+	<div class="sb-waitlist-copy">
+		<h2>What you’ll hear about</h2>
+		<ul>
+			<li>When kits open for order, with final pricing and contents</li>
+			<li>Test results from our airflow and drying batches</li>
+			<li>Build guide updates and printable templates as they ship</li>
+		</ul>
+		<p>Joining is free, doesn’t reserve a kit, and carries no obligation. While we finish testing V1, you can follow progress on the <a href="/status/">project status</a> page or build right away with the <a href="/guide/">free Open guide</a>.</p>
+	</div>
+	<div>
+		<WaitlistForm doneHeading="h2" />
+	</div>
+</div>

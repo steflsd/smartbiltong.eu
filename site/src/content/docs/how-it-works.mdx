@@ -1,0 +1,56 @@
+---
+title: How it works
+description: Air is pulled out high on one end of the box and enters low on the other. Manual or smart, the box works the same way.
+template: splash
+prev: false
+next: false
+---
+
+import { Aside } from '@astrojs/starlight/components';
+import AirflowDiagram from '../../components/AirflowDiagram.astro';
+
+## Airflow
+
+Biltong dries when a steady stream of room air carries moisture away from the meat. SmartBiltong does that with one external fan and one passive intake vent:
+
+- **Exhaust:** an 80&nbsp;mm adjustable-speed fan mounted outside one short wall, high up, pulls air out of the box.
+- **Intake:** a 120&nbsp;mm mesh-covered opening on the opposite short wall, low down just above the drip tray, lets room air in.
+- **Expected path:** air travels diagonally across the four hanging rods. So far we’ve verified airflow direction at the vents; uniformity tests across all four rods are next.
+
+<AirflowDiagram caption="Side view (not to scale). Arrows show the intended diagonal airflow path; uniformity across rods is next on the Lab test list." />
+
+Both openings are covered with fine aluminium mesh to keep insects out. Because the fan sits outside the box, the inside stays uncluttered for cleaning and the IKEA SAMLA lid lifts straight off.
+
+## Manual or smart
+
+Manual control has been tested on V1. The Connect column describes planned smart-home features using Home Assistant (see [electronics specs](/docs/electronics/) for hardware details).
+
+| | SmartBiltong Base | Connect (planned) |
+| --- | --- | --- |
+| Fan speed | Manual speed knob | Controlled or automated from Home Assistant |
+| Monitoring | Battery thermo-hygrometer | Inside and room temperature/humidity, fan RPM and history graphs |
+| Alerts | — | Fan stall, sensor faults, humidity out of range |
+| Power | 12&nbsp;V adapter outside the box | Reuses the exact same 12&nbsp;V adapter |
+
+## Why there’s no heater
+
+Traditional biltong boxes often put a 40–60&nbsp;W incandescent bulb at the bottom to warm the air slightly in cold or damp rooms. This dryer leaves it out:
+
+- **Safety:** a 230&nbsp;V mains bulb inside a damp plastic box, directly underneath dripping meat, is an avoidable shock and fire risk.
+- **Drying quality:** too much heat hardens the outside of the strips before the inside dries (case hardening), and warmth can help bacteria grow if the cure isn’t right.
+- **Availability:** general-purpose incandescent bulbs are largely phased out across the EU.
+
+Summer and winter testing will show whether an optional low-voltage external heat module is ever worth adding.
+
+<Aside type="note" title="Food safety">
+Airflow and humidity readings show how the cabinet behaves—they don’t prove that meat is safe to eat. Read the [food-safety notes](/docs/food-safety/) before curing your first batch.
+</Aside>
+
+<div class="sb-next-strip not-content">
+	<p><strong>Ready to build or compare kits?</strong> Start with the free Open guide today or check the planned kit lineup.</p>
+	<div class="sb-next-links">
+		<a href="/guide/">Start the build guide →</a>
+		<a href="/kits/">Compare planned kits →</a>
+		<a href="/lab/">Read Lab readings →</a>
+	</div>
+</div>

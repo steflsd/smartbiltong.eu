@@ -1,0 +1,207 @@
+---
+interface Props {
+	caption?: string;
+}
+const {
+	caption = 'Side view (not to scale). Room air enters low through the 120 mm intake mesh, crosses four hanging rods, and leaves high via the external 80 mm fan.',
+} = Astro.props;
+---
+
+<figure class="sb-airflow-figure not-content">
+	<svg
+		viewBox="0 0 640 345"
+		xmlns="http://www.w3.org/2000/svg"
+		role="img"
+		aria-label="Side view of the SmartBiltong dryer showing low 120 mm intake mesh, four stainless rods with hanging strips above a drip tray, optional humidity sensor, and high external 80 mm exhaust fan."
+		class="sb-airflow-svg"
+	>
+		<defs>
+			<marker id="sb-air-arrow" markerWidth="8" markerHeight="8" refX="6" refY="3.5" orient="auto">
+				<path d="M0 0.5L6.5 3.5L0 6.5Z" class="air-head" />
+			</marker>
+		</defs>
+
+		<!-- SAMLA enclosure -->
+		<rect x="118" y="58" width="404" height="236" rx="10" class="box-body" />
+		<!-- Removable lid -->
+		<rect x="110" y="44" width="420" height="16" rx="5" class="box-lid" />
+		<text x="320" y="30" text-anchor="middle" class="lbl-strong">Removable lid</text>
+
+		<!-- S-hooks -->
+		<g class="hook-stroke">
+			<path d="M186 84v24q0 11 8 11v-7" />
+			<path d="M275 84v24q0 11 8 11v-7" />
+			<path d="M364 84v24q0 11 8 11v-7" />
+			<path d="M453 84v24q0 11 8 11v-7" />
+		</g>
+
+		<!-- Hanging biltong strips + fat cap -->
+		<g class="strip-body">
+			<rect x="174" y="118" width="26" height="136" rx="6" />
+			<rect x="263" y="118" width="26" height="136" rx="6" />
+			<rect x="352" y="118" width="26" height="136" rx="6" />
+			<rect x="441" y="118" width="26" height="136" rx="6" />
+		</g>
+		<g class="strip-fat">
+			<rect x="193" y="123" width="6" height="126" rx="2" />
+			<rect x="282" y="123" width="6" height="126" rx="2" />
+			<rect x="371" y="123" width="6" height="126" rx="2" />
+			<rect x="460" y="123" width="6" height="126" rx="2" />
+		</g>
+
+		<!-- Stainless rods (end view) -->
+		<g class="rod-dot">
+			<circle cx="186" cy="84" r="5.5" />
+			<circle cx="275" cy="84" r="5.5" />
+			<circle cx="364" cy="84" r="5.5" />
+			<circle cx="453" cy="84" r="5.5" />
+		</g>
+
+		<!-- Low intake mesh (left) -->
+		<rect x="110" y="202" width="14" height="66" rx="2" class="mesh-fill" />
+
+		<!-- High exhaust fan (outside right) -->
+		<rect x="520" y="72" width="26" height="52" rx="4" class="fan-fill" />
+
+		<!-- Drip tray -->
+		<rect x="142" y="272" width="356" height="11" rx="3" class="tray-fill" />
+
+		<!-- Optional humidity sensor -->
+		<rect x="502" y="212" width="14" height="22" rx="3" class="sensor-fill" />
+
+		<!-- Airflow arrows -->
+		<g class="air-path" marker-end="url(#sb-air-arrow)">
+			<path d="M18 235H150" />
+			<path d="M546 98H624" />
+			<path d="M148 264Q214 242 238 152" stroke-dasharray="7 6" />
+			<path d="M306 258Q332 198 336 116" stroke-dasharray="7 6" />
+			<path d="M412 260Q478 226 496 114" stroke-dasharray="7 6" />
+		</g>
+
+		<!-- Labels (sized for >=12px CSS readability even at 390px mobile) -->
+		<text x="8" y="170" class="lbl">120 mm</text>
+		<text x="8" y="198" class="lbl">intake</text>
+
+		<text x="632" y="158" text-anchor="end" class="lbl">80 mm</text>
+		<text x="632" y="186" text-anchor="end" class="lbl">exhaust</text>
+
+		<text x="632" y="250" text-anchor="end" class="lbl-muted">Sensor</text>
+		<text x="632" y="276" text-anchor="end" class="lbl-muted">(optional)</text>
+		<line x1="516" y1="224" x2="544" y2="244" class="leader-line" />
+
+		<text x="320" y="330" text-anchor="middle" class="lbl-strong">Drip tray</text>
+	</svg>
+	{caption && <figcaption>{caption}</figcaption>}
+</figure>
+
+<style>
+	.sb-airflow-figure {
+		margin: 1.5rem 0 1.75rem;
+		padding: clamp(0.75rem, 2vw, 1.5rem);
+		border: 1px solid var(--sl-color-gray-5);
+		border-radius: 0.75rem;
+		background: var(--sb-surface);
+	}
+
+	.sb-airflow-svg {
+		display: block;
+		width: 100%;
+		max-width: 44rem;
+		height: auto;
+		margin-inline: auto;
+		font-family: var(--sl-font);
+	}
+
+	.box-body {
+		fill: var(--sb-diagram-box-fill);
+		stroke: var(--sb-diagram-box-stroke);
+		stroke-width: 2;
+	}
+
+	.box-lid {
+		fill: var(--sb-diagram-lid);
+	}
+
+	.hook-stroke {
+		fill: none;
+		stroke: var(--sl-color-gray-3);
+		stroke-width: 2.75;
+		stroke-linecap: round;
+	}
+
+	.strip-body {
+		fill: var(--sb-diagram-strip);
+		stroke: var(--sb-diagram-strip-stroke);
+		stroke-width: 1.25;
+	}
+
+	.strip-fat {
+		fill: #e8d2a6;
+	}
+
+	.rod-dot {
+		fill: var(--sl-color-gray-2);
+	}
+
+	.mesh-fill {
+		fill: var(--sb-diagram-mesh);
+		stroke: var(--sb-diagram-box-stroke);
+		stroke-width: 1.25;
+	}
+
+	.fan-fill {
+		fill: var(--sl-color-gray-3);
+	}
+
+	.tray-fill {
+		fill: var(--sb-diagram-lid);
+	}
+
+	.sensor-fill {
+		fill: var(--sl-color-accent);
+	}
+
+	.air-path {
+		fill: none;
+		stroke: var(--sb-diagram-air);
+		stroke-width: 3;
+		stroke-linecap: round;
+	}
+
+	.air-head {
+		fill: var(--sb-diagram-air);
+	}
+
+	.leader-line {
+		stroke: var(--sl-color-gray-3);
+		stroke-width: 1.5;
+		stroke-dasharray: 3 3;
+	}
+
+	.lbl,
+	.lbl-strong,
+	.lbl-muted {
+		font-size: 24px;
+		fill: var(--sl-color-gray-1);
+	}
+
+	.lbl-strong {
+		font-weight: 600;
+		fill: var(--sl-color-white);
+	}
+
+	.lbl-muted {
+		font-size: 23px;
+		fill: var(--sl-color-gray-2);
+	}
+
+	figcaption {
+		margin: 0.85rem auto 0;
+		max-width: 58ch;
+		text-align: center;
+		text-wrap: pretty;
+		font-size: var(--sl-text-xs);
+		line-height: 1.5;
+		color: var(--sl-color-gray-3);
+	}
+</style>

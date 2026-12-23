@@ -1,0 +1,24 @@
+{
+	"name": "site",
+	"type": "module",
+	"version": "0.0.1",
+	"scripts": {
+		"dev": "astro dev",
+		"start": "astro dev",
+		"build": "astro build",
+		"preview": "astro preview",
+		"update": "pnpm up -i -L -r",
+		"astro": "astro",
+		"deploy": "pnpm run check:legal && astro build && cf deploy ./dist",
+		"deploy:dry": "astro build && cf deploy ./dist --dry-run",
+		"check:legal": "! grep -rn 'TODO-' src/content/docs/impressum.md src/content/docs/privacy.md || (echo 'Fill in the Impressum and privacy details before deploying.' && exit 1)"
+	},
+	"dependencies": {
+		"@astrojs/starlight": "^0.43.4",
+		"astro": "^7.5.3",
+		"sharp": "^0.35.3"
+	},
+	"devDependencies": {
+		"cf": "^1.1.0"
+	}
+}
