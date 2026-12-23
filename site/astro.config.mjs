@@ -40,7 +40,7 @@ export default defineConfig({
 				{
 					icon: 'github',
 					label: 'GitHub',
-					href: 'https://github.com/steflsd/smartbiltong',
+					href: 'https://github.com/steflsd/smartbiltong.eu',
 				},
 			],
 			components: {

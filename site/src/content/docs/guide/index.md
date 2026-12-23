@@ -4,7 +4,7 @@ description: What you need to build the dryer, and the order of the build.
 prev: false
 ---
 
-This is **SmartBiltong Open**: the full, free build guide. Start with the [V1 parts list](/guide/parts/), check [project status](/status/), or browse the [source repository on GitHub](https://github.com/steflsd/smartbiltong).
+This is **SmartBiltong Open**: the full, free build guide. Start with the [V1 parts list](/guide/parts/), check [project status](/status/), or browse the [source repository on GitHub](https://github.com/steflsd/smartbiltong.eu).
 
 <div class="sb-meta-strip not-content">
 	<div class="sb-meta-item">

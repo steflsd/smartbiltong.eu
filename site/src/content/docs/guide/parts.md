@@ -5,7 +5,7 @@ description: Components used on the manual V1 prototype and the parts planned fo
 
 These are the parts we used on the first prototype. The [planned kits](/kits/) may differ. Check the dimensions on your own box before cutting.
 
-**Approximate V1 parts cost:** around **€56** in hardware, mesh, fan, power adapter and speed control used per dryer, plus **~€10** for the IKEA SAMLA 65&nbsp;L box and lid and **~€8.50** for a drip tray (**~€75 total**, or **~€81** with an inside thermo-hygrometer). That counts only the quantities used in one dryer and excludes reusable tools, shipping and multi-pack leftovers. See the detailed [bill of materials on GitHub](https://github.com/steflsd/smartbiltong/blob/main/docs/bill-of-materials.md).
+**Approximate V1 parts cost:** around **€56** in hardware, mesh, fan, power adapter and speed control used per dryer, plus **~€10** for the IKEA SAMLA 65&nbsp;L box and lid and **~€8.50** for a drip tray (**~€75 total**, or **~€81** with an inside thermo-hygrometer). That counts only the quantities used in one dryer and excludes reusable tools, shipping and multi-pack leftovers. See the detailed [bill of materials on GitHub](https://github.com/steflsd/smartbiltong.eu/blob/main/docs/bill-of-materials.md).
 
 ## Cabinet and hanging hardware
 
