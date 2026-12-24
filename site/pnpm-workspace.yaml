@@ -1,3 +1,8 @@
 allowBuilds:
   esbuild: true
   workerd: true
+# Patched versions for security alerts in svgo's dependencies (build-time only).
+# Remove once svgo depends on domutils >= 4.1.0 and css-what >= 8.1.0 itself.
+overrides:
+  domutils: ^4.1.0
+  css-what: ^8.1.0
