@@ -1,6 +1,6 @@
 # Smart Biltong Dryer
 
-A build and learning repo for a repairable biltong box based on a 65 L IKEA SAMLA. The project records construction, part costs, design decisions and experiments as it works towards a public open-source release, with official kits sold as SmartBiltong.
+A build and learning repo for a repairable biltong box based on a 65 L IKEA SAMLA. This open-source project records construction, part costs, design decisions and experiments. Official kits are planned under the SmartBiltong name.
 
 **V1 is in testing.** The manual SAMLA cabinet is built and running initial trials. See [project status](https://smartbiltong.eu/status/) for current hardware state, and [`experiments/`](experiments/) for airflow and drying logs. The cabinet is experimental and has no validated food-processing method. [Food-safety notes](https://smartbiltong.eu/docs/food-safety/)
 

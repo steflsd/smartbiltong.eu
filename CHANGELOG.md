@@ -40,8 +40,7 @@
 - Added Cloudflare Workers deployment for the site (`wrangler.jsonc`, `pnpm deploy`) on smartbiltong.eu.
 - Added Impressum and privacy pages to the site, linked from a footer on every page.
 - Added a Loops waitlist form to the site and a waitlist section to the privacy policy. Connected to the Loops form; sign-ups arrive tagged userGroup=waitlist.
-- Took the site offline and replaced the personal details in the Impressum and privacy policy with TODO placeholders until a business address is in place. `pnpm run deploy` now refuses to run while placeholders remain.
-- Relaunched with an interim Impressum showing only SmartBiltong, Kärnten and the contact email. It must be completed with the business address and trade registration before anything is sold.
+- Added a legal placeholder check: `pnpm run deploy` refuses to run while the Impressum or privacy policy contains TODO placeholders.
 - New home page hero: "Biltong at home, in a box you build yourself", with the open-source kit in the tagline and a build-guide button.
 - Put the waitlist form on the home page, straight under the hero.
 - Made the website the only copy of the build guide and project pages. Merged the extra detail from the offline journal into the site (full build log, heat rules, controller specs, hook-making notes, marking and guard details) and removed the journal, its Pandoc build and the duplicate images. Moved meat sourcing and flavour notes to `experiments/recipes/`.
