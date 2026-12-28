@@ -22,6 +22,12 @@ Amounts are scaled from the batch 01 proposal to 2.056 kg. Confirmed done as pla
 | Weigh | Each piece after the rub, on its hook; thickness not recorded yet |
 | Target | About 28–35 % loss; weigh from about 48 h |
 
+## Storage and safety at this target
+
+In [Karolenko et al. (2020)](https://www.mdpi.com/2076-2607/8/5/791) (22–25 °C, 55 % RH, pieces about 1.9 cm thick), 28–35 % moisture loss came at about day 2–3. Read off the graphs, water activity inside was then still about 0.93–0.96 and *Salmonella* was down by only about 2–4 log. Most trials needed 4–8 days to reach the 5-log goal. Their recipe differs from this one, so this is a comparison, not a validation.
+
+Pieces taken down at 28–35 % are not shelf-stable. Treat them like cured raw meat: refrigerate or freeze, eat soon, and do not serve them to anyone pregnant, very young, elderly or immunocompromised.
+
 ## Drying setup
 
 - Hung 2026-12-28, at 10:15; `elapsed_h` counts from it.
@@ -54,5 +60,6 @@ The last two columns are the scale weights at 28 % and 35 % raw loss, on the hoo
 - Vinegar mix, reported done at 09:35: 284 ml red wine vinegar (all there was; 7.1 % assumed, same as batch 01) + 122 ml water + 108 ml undiluted Sarson's malt vinegar (5 %), 514 ml at about 5 %. Replaces the all-red-wine plan.
 - 09:48: meat into the vinegar. Planned 10 min, turned at 5 min.
 - 10:15: hung, fan on lowest speed. Cabinet 23.4 °C / 42 %, room 22.8 °C / 39 %.
+- 10:31: cabinet 22.1 °C / 58 %, fan still on lowest speed. Up from 42 % in 16 minutes, as the wet meat gives off moisture.
 
 ## Observations
