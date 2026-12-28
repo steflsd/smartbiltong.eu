@@ -9,6 +9,7 @@ Measured meat-drying runs in the cabinet. Each batch lives in its own dated fold
 | Batch | Cabinet | Raw (trimmed) | Method | Status |
 | --- | --- | --- | --- | --- |
 | [2026-12-13 Batch 01](2026-12-13-batch-01/README.md) | V1 SAMLA (manual PWM) | 2.24 kg | Split test: malt vs red wine vinegar (Ref 2) | Done 2026-12-16 |
+| [2026-12-28 Batch 02](2026-12-28-batch-02/README.md) | V1 SAMLA (manual PWM) | 2.056 kg | Shorter salt and soak, red wine vinegar topped up with malt | Drying since 2026-12-28 |
 
 ## Folder layout and schemas
 

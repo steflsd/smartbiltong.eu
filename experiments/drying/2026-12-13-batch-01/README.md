@@ -118,14 +118,17 @@ From the tastings (raw rub, a small piece at 28 h, pieces 4, 7, 3 and 12 at abou
 
 | | Batch 1 | Batch 2 (proposed) |
 | --- | --- | --- |
-| Salt | 62.5 g/kg to cover, 30 min | 20 g/kg (2 %) weighed and rubbed on, 30 min, no excess. Within the 1.7–2.7 % salt range the Karolenko et al. (2020) trials found equally effective |
-| Vinegar soak | 20 min | Keep 20 min. Piece 12 (about 41 % loss) tasted fine for vinegar, so the vinegar notes on wetter pieces were probably the salt and the early stage. Red wine vinegar diluted to about 5 % preferred so far |
+| Order | Salt, soak, drip, rub, hang | Same |
+| Salt | 62.5 g/kg coarse salt to cover, 30 min in the fridge, into the vinegar with the salt still on | Same coarse salt to cover, but 15 min in the fridge, then shake or brush off the loose salt before the vinegar. 15 min is a guess to adjust in batch 3 |
+| Vinegar soak | 20 min, turned at 10 min | 10 min, turned at 5 min, same 250 ml/kg. Pieces 4 and 7 tasted too vinegary at about 28–33 % loss, which is the new target range; only the drier piece 12 (about 41 %) was fine. Red wine vinegar diluted to about 5 % preferred so far |
 | Rub | 15 g coriander + 7.5 g pepper per kg (2:1) | 9 g coriander + 3 g pepper per kg (3:1) |
 | Strips | Mixed sizes (56–244 g) | More even sizes; thickness recorded per piece |
 | Weighing | Before rub, without hook | After rub, on the hook |
 | Target | 40–50 % loss | About 28–35 % loss (pieces 4 and 7 preferred at 28–33 %) |
 | Layout | Vinegars grouped by rod | Groups alternated on every rod |
 
-Change mainly the salt (and the pepper ratio) in batch 2, and keep the soak the same, so a better taste can be put down to the salt. If batch 2 still tastes too vinegary at 28–35 % loss, shorten the soak in batch 3 rather than diluting below about 5 %: in the Karolenko et al. (2020) trials, vinegar strength mattered most for pathogen reduction.
+The salt is a covering amount and part of it comes off, so the salt left in the meat is not known in either batch. Time the salting exactly so the two can be compared. Alternative if the salt is still hard to control: a weighed 20 g/kg in a zip-lock with a little vinegar and the rub, about 2 h in the fridge, hung without rinsing.
+
+Batch 2 changes the salting time, the soak time and the rub, and keeps the vinegar at about 5 %. Score salt and vinegar separately at each tasting, since both change. A shorter soak also rinses off less salt, so brush the loose salt off well first. An earlier version of this plan said vinegar strength mattered most for pathogen reduction in the Karolenko et al. (2020) trials; that has not been checked against the full paper. The shorter salting and soak are not validated for safety either, and less time in the acid may mean less pathogen reduction.
 
 With even strip thickness, the 28–35 % target should arrive at roughly 55–60 h under these conditions; weigh from about 48 h.

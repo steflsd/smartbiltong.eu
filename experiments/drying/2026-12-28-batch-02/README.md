@@ -1,0 +1,58 @@
+# Batch 02: shorter salt and soak, 2026-12-28
+
+Follows the batch 2 proposal in [Batch 01](../2026-12-13-batch-01/README.md). Readings are in [`readings.csv`](readings.csv), per-piece weights in [`pieces.csv`](pieces.csv).
+
+**Not validated for food.** The shorter salting and soak are not validated for safety either. See the [food-safety notes](https://smartbiltong.eu/docs/food-safety/).
+
+## Meat
+
+- 2.056 kg wet, after trimming.
+- Cut, bought weight and strip thickness: not recorded yet.
+
+## Method
+
+Amounts are scaled from the batch 01 proposal to 2.056 kg. Confirmed done as planned, apart from the vinegar mix.
+
+| Step | Done |
+| --- | --- |
+| Salt | 128 g coarse sea salt (62.3 g/kg), 15 min in the fridge, then brush off the loose salt well |
+| Vinegar soak | 10 min, turned at 5 min: 284 ml red wine vinegar (7.1 % assumed) + 122 ml water + 108 ml Sarson's malt vinegar (5 %), about 5 % |
+| Drip | No rinse, no patting dry |
+| Rub | 18.5 g roasted coarse-ground coriander + 6.2 g coarse-ground black pepper (3:1) |
+| Weigh | Each piece after the rub, on its hook; thickness not recorded yet |
+| Target | About 28–35 % loss; weigh from about 48 h |
+
+## Drying setup
+
+- Hung 2026-12-28, at 10:15; `elapsed_h` counts from it.
+- Fan on its lowest speed.
+- 11 pieces, 2095.1 g in total. Weights include the rub and the hook (about 2.1 g each), so later weigh-ins on the hook compare directly.
+
+## Pieces
+
+Rods are numbered as in batch 01: rod 1 nearest the intake, rod 4 nearest the exhaust fan. Positions run along each rod in the order the pieces were listed. The thermo-hygrometer hangs at rod 2, position 2.
+
+The last two columns are the scale weights at 28 % and 35 % raw loss, on the hook. The rub and hook do not dry, so the meat itself has lost slightly more than the raw figure.
+
+| Piece | Rod | Position | Hung g | 28 % loss g | 35 % loss g |
+| --- | --- | --- | --- | --- | --- |
+| 1 | 1 | 1 | 275.5 | 198 | 179 |
+| 2 | 1 | 2 | 201.6 | 145 | 131 |
+| 3 | 1 | 3 | 230.8 | 166 | 150 |
+| 4 | 2 | 1 | 42.9 | 31 | 28 |
+| 5 | 2 | 3 | 195.8 | 141 | 127 |
+| 6 | 3 | 1 | 286.4 | 206 | 186 |
+| 7 | 3 | 2 | 126.2 | 91 | 82 |
+| 8 | 3 | 3 | 77.6 | 56 | 50 |
+| 9 | 4 | 1 | 216 | 156 | 140 |
+| 10 | 4 | 2 | 276.5 | 199 | 180 |
+| 11 | 4 | 3 | 165.8 | 119 | 108 |
+
+## Log
+
+- 09:29: salt on, 128 g (62.3 g/kg). Planned 15 min.
+- Vinegar mix, reported done at 09:35: 284 ml red wine vinegar (all there was; 7.1 % assumed, same as batch 01) + 122 ml water + 108 ml undiluted Sarson's malt vinegar (5 %), 514 ml at about 5 %. Replaces the all-red-wine plan.
+- 09:48: meat into the vinegar. Planned 10 min, turned at 5 min.
+- 10:15: hung, fan on lowest speed. Cabinet 23.4 °C / 42 %, room 22.8 °C / 39 %.
+
+## Observations

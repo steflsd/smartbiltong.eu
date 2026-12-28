@@ -1,0 +1,2 @@
+timestamp,elapsed_h,batch_weight_g,cabinet_temp_c,cabinet_rh_pct,ambient_temp_c,ambient_rh_pct,fan_setting,notes
+2026-12-28T10:15+01:00,0,2095.1,23.4,42,22.8,39,lowest,"Just hung, fan on. Weight is the sum of the per-piece weights in pieces.csv. Cabinet AH ~8.8 g/m³, room ~7.9 g/m³ (ΔAH ~+0.9)."
