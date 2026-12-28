@@ -63,5 +63,7 @@ The last two columns are the scale weights at 28 % and 35 % raw loss, on the hoo
 - 10:31: cabinet 22.1 °C / 58 %, fan still on lowest speed. Up from 42 % in 16 minutes, as the wet meat gives off moisture.
 - 10:51: cabinet 21.8 °C / 62 %, room 23.3 °C / 40 %, fan still on lowest speed. Just above the 50–60 % band in the draft fan rules.
 - 10:52: fan turned up a quarter turn from lowest, to bring the humidity back under 60 %.
+- 12:07: cabinet 21.8 °C / 56 %, room 23.5 °C / 40 %, fan unchanged. Back inside the 50–60 % band, down from 62 % at 10:51.
+- 16:36: cabinet 21.8 °C / 56 %, room 23.3 °C / 40 %, fan unchanged. Cabinet reading the same as at 12:07.
 
 ## Observations
