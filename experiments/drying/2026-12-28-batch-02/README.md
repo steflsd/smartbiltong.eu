@@ -61,5 +61,7 @@ The last two columns are the scale weights at 28 % and 35 % raw loss, on the hoo
 - 09:48: meat into the vinegar. Planned 10 min, turned at 5 min.
 - 10:15: hung, fan on lowest speed. Cabinet 23.4 °C / 42 %, room 22.8 °C / 39 %.
 - 10:31: cabinet 22.1 °C / 58 %, fan still on lowest speed. Up from 42 % in 16 minutes, as the wet meat gives off moisture.
+- 10:51: cabinet 21.8 °C / 62 %, room 23.3 °C / 40 %, fan still on lowest speed. Just above the 50–60 % band in the draft fan rules.
+- 10:52: fan turned up a quarter turn from lowest, to bring the humidity back under 60 %.
 
 ## Observations
