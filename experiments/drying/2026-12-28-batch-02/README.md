@@ -73,6 +73,7 @@ The last two columns are the scale weights at 28 % and 35 % raw loss, on the hoo
 - About 14:14: piece 8 (probably; identified by size) taken down early and eaten whole, unweighed, so its loss is unknown. Taste so far: salt good, vinegar slightly too high. 9 pieces left hanging. Also a taste note only, not a safety result.
 - About 15:33: piece 7 weighed, 97.1 g on the hook, down from 126.2 g: 23.1 % raw loss, short of the 28 % mark (91 g). Ahead of piece 4 (20.5 % about two hours earlier) despite being about three times its weight.
 - About 15:46: vinegar judged definitely too strong, apparently from tasting piece 7. Whether any of piece 7 went back up is not recorded.
+- About 21:00: piece 11 (identified as "far top right", and the weight fits) weighed, 122.9 g on the hook, down from 165.8 g: 25.9 % raw loss, short of the 28 % mark (119 g). Taste tested; no taste notes yet, and whether any of it went back up is not recorded. A taste test only, not a safety result.
 
 ## Observations
 
