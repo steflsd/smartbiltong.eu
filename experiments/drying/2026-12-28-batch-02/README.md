@@ -72,5 +72,9 @@ The last two columns are the scale weights at 28 % and 35 % raw loss, on the hoo
 - About 13:33: piece 4 taken down and eaten whole at that weight, still raw inside by choice. "Tasted great." Salt, vinegar and thickness not noted. 10 pieces left hanging. This is a taste note, not a sign that it was safe at 20.5 % loss.
 - About 14:14: piece 8 (probably; identified by size) taken down early and eaten whole, unweighed, so its loss is unknown. Taste so far: salt good, vinegar slightly too high. 9 pieces left hanging. Also a taste note only, not a safety result.
 - About 15:33: piece 7 weighed, 97.1 g on the hook, down from 126.2 g: 23.1 % raw loss, short of the 28 % mark (91 g). Ahead of piece 4 (20.5 % about two hours earlier) despite being about three times its weight.
+- About 15:46: vinegar judged definitely too strong, apparently from tasting piece 7. Whether any of piece 7 went back up is not recorded.
 
 ## Observations
+
+- Taste, from pieces eaten early (20.5 % loss for piece 4, 23.1 % at piece 7's weigh-in, piece 8 unknown): salt good, vinegar too strong.
+- For batch 03: shorten the vinegar soak. Suggested 6 min instead of 10, turned at 3 min, with the same roughly 5 % mix and the same 15 min salting. Not validated for safety: less acid also means less protection against bacteria.
