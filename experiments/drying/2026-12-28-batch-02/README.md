@@ -70,5 +70,6 @@ The last two columns are the scale weights at 28 % and 35 % raw loss, on the hoo
 - 13:16: fan turned down slightly from lowest + 1/4 turn, amount not recorded. The reading above is taken as from before the change.
 - About 13:20: piece 4 (the smallest) weighed early, 34.1 g on the hook, down from 42.9 g: 20.5 % raw loss, short of the 28 % mark (31 g).
 - About 13:33: piece 4 taken down and eaten whole at that weight, still raw inside by choice. "Tasted great." Salt, vinegar and thickness not noted. 10 pieces left hanging. This is a taste note, not a sign that it was safe at 20.5 % loss.
+- About 14:14: piece 8 (probably; identified by size) taken down early and eaten whole, unweighed, so its loss is unknown. Taste so far: salt good, vinegar slightly too high. 9 pieces left hanging. Also a taste note only, not a safety result.
 
 ## Observations
