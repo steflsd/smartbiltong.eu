@@ -77,4 +77,20 @@ The last two columns are the scale weights at 28 % and 35 % raw loss, on the hoo
 ## Observations
 
 - Taste, from pieces eaten early (20.5 % loss for piece 4, 23.1 % at piece 7's weigh-in, piece 8 unknown): salt good, vinegar too strong.
-- For batch 03: shorten the vinegar soak. Suggested 6 min instead of 10, turned at 3 min, with the same roughly 5 % mix and the same 15 min salting. Not validated for safety: less acid also means less protection against bacteria.
+- For batch 03: less vinegar, as a split test. See below.
+
+## Batch 03 proposal: soak vs light coat
+
+Question: is a full soak worth the vinegar, or does a small measured coat do the same job?
+
+| | Group A: short soak | Group B: light coat |
+| --- | --- | --- |
+| Vinegar, about 5 % | 250 ml/kg, 6 min, turned at 3 min, then drip | 30 ml/kg in a zip-lock, massaged in for 1–2 min, then hung with whatever clings |
+| Salt, both groups | Same as batch 02: 62.3 g/kg coarse, 15 min in the fridge, brushed off well | Same |
+| Rub, both groups | Same as batch 02: 9 g/kg coriander + 3 g/kg pepper | Same |
+
+- Same vinegar mix for both groups. Match the groups for piece size and thickness, and alternate them on every rod.
+- Record thickness, and weigh each piece on its hook after the rub.
+- Taste both groups at the same loss, within 28–35 %, and score salt and vinegar separately. Group B may taste saltier, as a soak rinses off some salt.
+- The 6 min and 30 ml/kg are starting guesses. For scale, the 2–4 % vinegar in the Karolenko et al. (2020) marinade is roughly 20–40 ml/kg, but that meat was vacuum tumbled and/or held overnight in the marinade, not briefly coated.
+- Not validated for safety. No study comparing a soak with a light coat was found, and less acid may mean less pathogen reduction. Dry to target before tasting.
