@@ -68,5 +68,6 @@ The last two columns are the scale weights at 28 % and 35 % raw loss, on the hoo
 - 2026-12-29 06:45: cabinet 22.5 °C / 50 %, room 23.8 °C / 37 %, no fan change reported. At the bottom of the 50–60 % band, down from 56 % at 16:36.
 - 13:16: cabinet 21.8 °C / 47 %, room 23.1 °C / 32 %. Below the 50–60 % band, with the room also drier than at 06:45 (37 %).
 - 13:16: fan turned down slightly from lowest + 1/4 turn, amount not recorded. The reading above is taken as from before the change.
+- About 13:20: piece 4 (the smallest) weighed early, 34.1 g on the hook, down from 42.9 g: 20.5 % raw loss, short of the 28 % mark (31 g).
 
 ## Observations
