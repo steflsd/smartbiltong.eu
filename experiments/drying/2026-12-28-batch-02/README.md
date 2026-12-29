@@ -66,5 +66,7 @@ The last two columns are the scale weights at 28 % and 35 % raw loss, on the hoo
 - 12:07: cabinet 21.8 °C / 56 %, room 23.5 °C / 40 %, fan unchanged. Back inside the 50–60 % band, down from 62 % at 10:51.
 - 16:36: cabinet 21.8 °C / 56 %, room 23.3 °C / 40 %, fan unchanged. Cabinet reading the same as at 12:07.
 - 2026-12-29 06:45: cabinet 22.5 °C / 50 %, room 23.8 °C / 37 %, no fan change reported. At the bottom of the 50–60 % band, down from 56 % at 16:36.
+- 13:16: cabinet 21.8 °C / 47 %, room 23.1 °C / 32 %. Below the 50–60 % band, with the room also drier than at 06:45 (37 %).
+- 13:16: fan turned down slightly from lowest + 1/4 turn, amount not recorded. The reading above is taken as from before the change.
 
 ## Observations
