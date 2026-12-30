@@ -75,12 +75,14 @@ The last two columns are the scale weights at 28 % and 35 % raw loss, on the hoo
 - About 15:46: vinegar judged definitely too strong, apparently from tasting piece 7. Piece 7 eaten whole. 8 pieces left hanging.
 - About 21:00: piece 11 (identified as "far top right", and the weight fits) weighed, 122.9 g on the hook, down from 165.8 g: 25.9 % raw loss, short of the 28 % mark (119 g). Eaten whole; no taste notes yet. 7 pieces left hanging (1, 2, 3, 5, 6, 9, 10). A taste test only, not a safety result.
 - 2026-12-30, about 08:40: cabinet 22.9 °C / 45 %, room 23.6 °C / 35 %, fan on lowest speed (when it was turned down to lowest is not recorded). Still below the 50–60 % band.
-- About 08:40: piece 10 (identified as top right, nearest the exhaust, and the weight fits) weighed, 197.5 g on the hook, down from 276.5 g: 28.6 % raw loss at about 46.4 h. First piece weighed inside the 28–35 % target. Whether it was taken down for good is not recorded.
+- About 08:40: piece 10 (identified as top right, nearest the exhaust, and the weight fits) weighed, 197.5 g on the hook, down from 276.5 g: 28.6 % raw loss at about 46.4 h. First piece weighed inside the 28–35 % target.
 - About 08:40: pieces nearest the exhaust fan feel slightly firmer than those near the intake, possibly from airflow. Same impression as in batch 01, where the rod weights showed no clear difference (26.4–28.3 % on day 2). No rod 1 piece has been weighed in this batch yet; piece 1 (275.5 g hung, rod 1) is a close match for piece 10 (276.5 g, rod 4).
+- About 08:45: piece 10 eaten. Vinegar clearly noticeable, specifically in the fat. A second taster said it was actually good. 6 pieces left hanging (1, 2, 3, 5, 6, 9). A taste note only, not a safety result.
 
 ## Observations
 
 - Taste, from pieces eaten early (20.5 % loss for piece 4, 23.1 % at piece 7's weigh-in, piece 8 unknown): salt good, vinegar too strong.
+- Piece 10, the first eaten inside the target (28.6 % loss): vinegar still clearly there in the fat, but a second taster liked it. For batch 03, taste fat and lean separately.
 - For batch 03: less vinegar, as a split test. See below.
 
 ## Batch 03 proposal: soak vs light coat
