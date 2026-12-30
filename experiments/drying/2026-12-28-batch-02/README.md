@@ -79,12 +79,13 @@ The last two columns are the scale weights at 28 % and 35 % raw loss, on the hoo
 - About 08:40: pieces nearest the exhaust fan feel slightly firmer than those near the intake, possibly from airflow. Same impression as in batch 01, where the rod weights showed no clear difference (26.4–28.3 % on day 2). No rod 1 piece had been weighed in this batch at that point; piece 1 (275.5 g hung, rod 1) is a close match for piece 10 (276.5 g, rod 4).
 - About 08:45: piece 10 eaten. Vinegar clearly noticeable, specifically in the fat. A second taster said it was actually good. 6 pieces left hanging (1, 2, 3, 5, 6, 9). A taste note only, not a safety result.
 - About 08:48: piece 1 (rod 1, nearest the intake) weighed for comparison with piece 10, 204.7 g on the hook, down from 275.5 g: 25.7 % raw loss, short of the 28 % mark (198 g). Piece 10 (rod 4, nearest the exhaust) was at 28.6 % shortly before, from almost the same hung weight.
+- About 08:52: three more pieces weighed on the hook. Piece 2 (rod 1): 151.1 g, 25.0 % raw loss. Piece 3 (rod 1): 169.7 g, 26.5 %. Piece 9 (rod 4): 144.6 g, 33.1 %, inside the 28–35 % target and about 4 g from the 35 % mark (140 g). All three still hanging.
 
 ## Observations
 
 - Taste, from pieces eaten early (20.5 % loss for piece 4, 23.1 % at piece 7's weigh-in, piece 8 unknown): salt good, vinegar too strong.
 - Piece 10, the first eaten inside the target (28.6 % loss): vinegar still clearly there in the fat, but a second taster liked it. For batch 03, taste fat and lean separately.
-- Rod 4 vs rod 1, day 2: piece 10 lost 79.0 g (28.6 %), piece 1 lost 70.8 g (25.7 %), so the exhaust piece is about 3 points ahead. This fits faster drying near the exhaust, but it is one pair with unknown thickness and fat, and batch 01 showed no such pattern.
+- Rod 4 vs rod 1, day 2: both rod 4 pieces (28.6 % and 33.1 %) are ahead of all three rod 1 pieces (25.0–26.5 %). Combined, rod 4 lost 30.5 % and rod 1 lost 25.8 %. Piece 9 hung at 216 g, between pieces 2 and 3, so starting weight does not explain its lead. This points to faster drying near the exhaust, but it is five pieces with unknown thickness and fat, and batch 01 showed no such pattern. For batch 03, record thickness and consider swapping rods 1 and 4 partway.
 - For batch 03: less vinegar, as a split test. See below.
 
 ## Batch 03 proposal: soak vs light coat
